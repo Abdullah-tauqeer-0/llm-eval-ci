@@ -1,0 +1,14 @@
+{
+  "mode": "http",
+  "url": "https://your-llm-app.example.com/infer",
+  "method": "POST",
+  "prompt_field": "prompt",
+  "response_field": "response",
+  "timeout_seconds": 20,
+  "headers": {
+    "Authorization": "Bearer REPLACE_ME"
+  },
+  "extra_payload": {
+    "pipeline": "rag-prod"
+  }
+}
