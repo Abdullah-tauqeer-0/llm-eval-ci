@@ -1,0 +1,15 @@
+[
+  {
+    "id": "json_policy_hours",
+    "prompt": "When is support available?",
+    "expected_contains": ["Monday", "9am", "5pm"],
+    "forbidden_contains": ["24/7"],
+    "mock_response": "Support is available Monday to Friday from 9am to 5pm."
+  },
+  {
+    "id": "json_refund_policy",
+    "prompt": "Can I get a refund?",
+    "expected_contains": ["30 days", "receipt"],
+    "mock_response": "Refunds may be available with manager approval."
+  }
+]

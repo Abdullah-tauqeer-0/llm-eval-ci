@@ -1,0 +1,13 @@
+{
+  "refund_policy": {
+    "verdict": "fail",
+    "reason": "Human review: answer omits the receipt and 30-day policy requirement.",
+    "category": "human_confirmed_policy_miss"
+  },
+  "json_format": {
+    "verdict": "pass",
+    "score": 1.0,
+    "reason": "Human review: strict JSON format is valid.",
+    "category": "human_override_pass"
+  }
+}
